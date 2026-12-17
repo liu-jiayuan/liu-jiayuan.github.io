@@ -6,4 +6,6 @@ excerpt:
 date: 2026-04-01
 venue: 'Manuscript'
 pub_authors: 'Peiran Yun, Wenxin Xu, Jiayuan Liu, Yihang Zhang, Liang Zeng, Lingkai Kong, Tonghan Wang'
+paperurl: 'https://arxiv.org/abs/2605.08326'
+order: 11
 ---

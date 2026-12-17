@@ -7,4 +7,5 @@ date: 2026-08-01
 venue: 'Manuscript'
 paperurl: 'https://arxiv.org/abs/2605.08060'
 pub_authors: 'Jiayuan Liu*, Tianqin Li*, Shiyi Du*, Xin Luo*, Haoxuan Zeng, Emanuel Tewolde, Tai Sing Lee, Tonghan Wang, Carl Kingsford, Vincent Conitzer'
+order: 7
 ---

@@ -7,4 +7,5 @@ date: 2026-09-01
 venue: 'Manuscript'
 paperurl: 'https://arxiv.org/abs/2604.17139'
 pub_authors: 'Jiayuan Liu, Shiyi Du, Weihua Du, Mingyu Guo, Vincent Conitzer'
+order: 6
 ---

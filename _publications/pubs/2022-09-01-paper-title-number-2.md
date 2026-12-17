@@ -8,6 +8,7 @@ venue: 'Published in <i>the twentieth International Symposium on Modeling and Op
 paperurl: 'https://ieeexplore.ieee.org/abstract/document/9930529'
 pub_authors: 'Jiayuan Liu, Canhui Chen, Lulu Zhou, Zhixuan Fang'
 citation: # 'Jiayuan Liu, Canhui Chen, Lulu Zhou, Zhixuan Fang, "Real-Time Recursive Routing in Payment Channel Network: A Bidding-based Design," <i>the twentieth International Symposium on Modeling and Optimization in Mobile, Ad Hoc and Wireless Networks (WiOpt)</i>, September 2022. '
+order: 19
 ---
 
 

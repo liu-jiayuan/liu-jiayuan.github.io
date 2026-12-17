@@ -8,6 +8,7 @@ venue: 'Workshop on Information Economics and LLMs at <i>the twenty-sixth ACM Co
 paperurl: 'https://arxiv.org/abs/2502.12203'
 pub_authors: 'Jiayuan Liu, Mingyu Guo, Vincent Conitzer'
 # citation: 'Your Name, You. (2009). &quot;Paper Title Number 1.&quot; <i>Journal 1</i>. 1(1).'
+order: 15
 ---
 <!-- This paper is about the number 1. The number 2 is left for future work. -->
 

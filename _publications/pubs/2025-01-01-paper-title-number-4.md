@@ -8,7 +8,7 @@ venue: 'Published in <i>the twenty-fourth International Conference on Autonomous
 paperurl: 'https://arxiv.org/abs/2502.14146'
 pub_authors: 'Jiayuan Liu, Siwei Wang, Zhixuan Fang'
 citation: # 'Jiayuan Liu, Siwei Wang, Zhixuan Fang, "Policy Gradient Algorithm for Multi-armed Bandits Robust to Adversarial Corruptions," <i>the twenty-fourth International Conference on Autonomous Agents and Multiagent Systems (AAMAS)</i>, May 2025. '
-
+order: 16
 ---
 <!-- This paper is about the number 1. The number 2 is left for future work. -->
 

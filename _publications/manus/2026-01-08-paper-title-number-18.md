@@ -6,4 +6,6 @@ excerpt:
 date: 2026-03-01
 venue: 'Manuscript'
 pub_authors: 'Zhefan Rao, Meng Chu, Xuan Zhang, ..., Jiayuan Liu, ..., Qifeng Chen, Haoxuan Che'
+paperurl: 'https://arxiv.org/abs/2610.31066'
+order: 12
 ---

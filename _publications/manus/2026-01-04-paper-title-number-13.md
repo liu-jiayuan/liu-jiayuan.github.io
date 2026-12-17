@@ -7,4 +7,5 @@ date: 2026-10-02
 venue: 'Published in <i>the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP)</i>'
 paperurl: 'https://arxiv.org/abs/2604.25012'
 pub_authors: 'Shiyi Du, Jiayuan Liu, Weihua Du, Yue Huang, Jiayi Li, Yingtao Luo, Xiangliang Zhang, Vincent Conitzer, Carl Kingsford'
+order: 3
 ---
